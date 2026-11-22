@@ -1,41 +1,5 @@
 {
   "reported_pmids": {
-    "42168610": {
-      "title": "Prognostic comparison of endoscopic submucosal dissection versus surgery for undifferentiated early gastric cancer: a Taiwan multicenter study.",
-      "reported_at": "2026-05-24T21:44:28.281873"
-    },
-    "42156572": {
-      "title": "Role of topical self-assembling peptide in preventing delayed bleeding following advanced endoscopic resection: a systematic review and meta-analysis.",
-      "reported_at": "2026-05-24T21:44:28.281873"
-    },
-    "42156571": {
-      "title": "Risk factors for non-curative resection after endoscopic submucosal dissection for early esophageal lesions and analysis of secondary treatment efficacy.",
-      "reported_at": "2026-05-24T21:44:28.281873"
-    },
-    "42155684": {
-      "title": "Validity Evidence for an Objective Scoring Tool for Endoscopic Tip Control During Snare Tip Soft Coagulation.",
-      "reported_at": "2026-05-24T21:44:28.281873"
-    },
-    "42159627": {
-      "title": "Consensus statement on the management of metastatic colorectal cancer beyond the second-line therapy in Saudi Arabia.",
-      "reported_at": "2026-05-25T22:01:12.753856"
-    },
-    "42171714": {
-      "title": "Perioperative physiological complexity trajectories and their association with molecular residual disease and long-term outcomes after curative colorectal cancer surgery: a prospective cohort study.",
-      "reported_at": "2026-05-25T22:01:12.753856"
-    },
-    "42165902": {
-      "title": "Microsatellite instability and mismatch repair deficiency prevalence among Hispanic/Latino individuals with colorectal cancer: a systematic review and meta-analysis.",
-      "reported_at": "2026-05-25T22:01:12.753856"
-    },
-    "42179287": {
-      "title": "Trends in Colorectal Dysplasia in Patients with Inflammatory Bowel Disease.",
-      "reported_at": "2026-05-25T22:01:12.753856"
-    },
-    "42179293": {
-      "title": "Preoperative Bowel Preparation Regimen and Postoperative Outcomes across Body Mass Index in Elective Colectomy for Colon Cancer: A Retrospective Cohort Study.",
-      "reported_at": "2026-05-25T22:01:12.753856"
-    },
     "42171774": {
       "title": "External validation of predictive models for prolonged postoperative ileus following colorectal resection.",
       "reported_at": "2026-05-28T22:24:55.772957"
@@ -1063,6 +1027,18 @@
     "43018938": {
       "title": "The Long Way to the Operating Room: In-Hospital Operative Delay and Outcomes in Colorectal Surgery.",
       "reported_at": "2026-11-19T02:06:20.489201"
+    },
+    "43058364": {
+      "title": "Safety of laparoscopic camera operation by clinical engineers in colorectal cancer surgery.",
+      "reported_at": "2026-11-22T00:45:25.386148"
+    },
+    "43044776": {
+      "title": "Cold and Hot Endoscopic Mucosal Resection for Colorectal Polyps: A Comprehensive Narrative Review.",
+      "reported_at": "2026-11-22T00:45:25.386148"
+    },
+    "43051380": {
+      "title": "DEEP MURAL INJURY DURING COLORECTAL ENDOSCOPIC SUBMUCOSAL DISSECTION: INCIDENCE, OUTCOMES, AND FACTORS ASSOCIATED WITH URGENT SURGERY IN A LARGE WESTERN COHORT.",
+      "reported_at": "2026-11-22T00:45:25.386148"
     }
   }
 }
