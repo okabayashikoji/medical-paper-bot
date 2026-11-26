@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "42171774": {
-      "title": "External validation of predictive models for prolonged postoperative ileus following colorectal resection.",
-      "reported_at": "2026-05-28T22:24:55.772957"
-    },
     "42207279": {
       "title": "A prospective cohort study evaluating disease-specific mortality in patients with early-stage Barrett's esophagus-related neoplasia following endoscopic therapy.",
       "reported_at": "2026-05-31T21:45:45.531299"
@@ -1059,6 +1055,10 @@
     "43055804": {
       "title": "Exploring preoperative prediction of conversion in minimally invasive colorectal cancer surgery using Swedish and Danish national register data.",
       "reported_at": "2026-11-23T01:13:50.629847"
+    },
+    "43055788": {
+      "title": "\"Let them do it\": surgeon proficiency level and outcomes after ostomy reversal: a single-center retrospective study and meta-analysis.",
+      "reported_at": "2026-11-26T03:15:32.245566"
     }
   }
 }
