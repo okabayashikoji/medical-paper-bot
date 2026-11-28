@@ -1,13 +1,5 @@
 {
   "reported_pmids": {
-    "42207279": {
-      "title": "A prospective cohort study evaluating disease-specific mortality in patients with early-stage Barrett's esophagus-related neoplasia following endoscopic therapy.",
-      "reported_at": "2026-05-31T21:45:45.531299"
-    },
-    "42191957": {
-      "title": "Efficacy of an internal traction device in colorectal endoscopic submucosal dissection: a multicenter randomized controlled trial.",
-      "reported_at": "2026-05-31T21:45:45.531299"
-    },
     "41832362": {
       "title": "Acceptability and Feasibility of a Virtual Multimodal (P)Rehabilitation Programme for Gastrointestinal Cancer Patients: The PRIORITY-CONNECT 2 Pilot Randomised Controlled Trial.",
       "reported_at": "2026-06-01T22:56:03.520061"
@@ -1059,6 +1051,10 @@
     "43055788": {
       "title": "\"Let them do it\": surgeon proficiency level and outcomes after ostomy reversal: a single-center retrospective study and meta-analysis.",
       "reported_at": "2026-11-26T03:15:32.245566"
+    },
+    "43070217": {
+      "title": "Changing Trends in Emergency Abdominal Surgery: A Three-Decade Experience of 5256 Procedures From a Tertiary Referral Center in North India.",
+      "reported_at": "2026-11-28T02:59:11.875903"
     }
   }
 }
