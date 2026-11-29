@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41832362": {
-      "title": "Acceptability and Feasibility of a Virtual Multimodal (P)Rehabilitation Programme for Gastrointestinal Cancer Patients: The PRIORITY-CONNECT 2 Pilot Randomised Controlled Trial.",
-      "reported_at": "2026-06-01T22:56:03.520061"
-    },
-    "41935608": {
-      "title": "The role of circulating tumor DNA in precision adjuvant therapy for colorectal cancer: a scoping review.",
-      "reported_at": "2026-06-01T22:56:03.520061"
-    },
-    "41926845": {
-      "title": "Predictive score for perineural invasion in colorectal cancer: A SEER-based case-control analysis.",
-      "reported_at": "2026-06-01T22:56:03.520061"
-    },
-    "42202707": {
-      "title": "Interpretable and non-linear machine learning models for quantitative ICG perfusion assessment in colorectal cancer anastomosis: A feasibility study.",
-      "reported_at": "2026-06-01T22:56:03.520061"
-    },
-    "40560497": {
-      "title": "Consensus Guideline for the Management of Colorectal Cancer with Peritoneal Metastases.",
-      "reported_at": "2026-06-01T22:56:03.520061"
-    },
     "42217048": {
       "title": "Safety and feasibility of early discharge (≤ 23 h) following loop ileostomy reversal: a systematic review and meta-analysis.",
       "reported_at": "2026-06-04T22:17:18.534532"
@@ -1055,6 +1035,10 @@
     "43070217": {
       "title": "Changing Trends in Emergency Abdominal Surgery: A Three-Decade Experience of 5256 Procedures From a Tertiary Referral Center in North India.",
       "reported_at": "2026-11-28T02:59:11.875903"
+    },
+    "43103639": {
+      "title": "Treatment Outcomes of Endoscopic Submucosal Dissection for Esophageal Adenocarcinoma arising from Long-Segment Barrett's Esophagus.",
+      "reported_at": "2026-11-29T01:43:37.238073"
     }
   }
 }
