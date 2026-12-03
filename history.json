@@ -1,33 +1,5 @@
 {
   "reported_pmids": {
-    "42217048": {
-      "title": "Safety and feasibility of early discharge (≤ 23 h) following loop ileostomy reversal: a systematic review and meta-analysis.",
-      "reported_at": "2026-06-04T22:17:18.534532"
-    },
-    "41790503": {
-      "title": "Influence of Circular Stapler Size and Number of Linear Stapler Firings on Anastomotic Leakage in Colorectal Surgery: A Retrospective Analysis of 1491 Patients.",
-      "reported_at": "2026-06-04T22:17:18.534532"
-    },
-    "42228437": {
-      "title": "Quadratus Lumborum Block During Minimally Invasive Colorectal Surgery: A Tool for Enhanced Recovery.",
-      "reported_at": "2026-06-04T22:17:18.534532"
-    },
-    "42215761": {
-      "title": "Optimizing transversus abdominis plane blocks in colorectal surgery: methodological queries and the fundamental question of indication.",
-      "reported_at": "2026-06-04T22:17:18.534532"
-    },
-    "42209862": {
-      "title": "Quantitative analysis of da Vinci 5 force feedback technology in robotic rectal surgery: a preliminary pilot study.",
-      "reported_at": "2026-06-04T22:17:18.534532"
-    },
-    "41685680": {
-      "title": "Textbook Outcome After IPAA for Ulcerative Colitis: A Nationwide Multicenter Study and Its Implications for Long-term Quality of Life.",
-      "reported_at": "2026-06-05T22:08:20.159617"
-    },
-    "41816975": {
-      "title": "Tumor Necrosis Factor Alpha Inhibitors Reduce Staged Surgery Rate and Prevent Postoperative Endoscopic Recurrence in Patients With Crohn's Disease.",
-      "reported_at": "2026-06-05T22:08:20.159617"
-    },
     "42012770": {
       "title": "Outcomes of Early Compared to Late Interval Cholecystectomy Post-Percutaneous Cholecystostomy in Patients Diagnosed With Acute Cholecystitis: A Systematic Review and Meta-Analysis.",
       "reported_at": "2026-06-06T21:53:02.713487"
@@ -1059,6 +1031,10 @@
     "43076974": {
       "title": "Robotic versus laparoscopic simultaneous resection for rectal cancer and synchronous liver metastases: the RAPTOR study.",
       "reported_at": "2026-11-30T02:18:21.621378"
+    },
+    "43113819": {
+      "title": "Impact of enhanced recovery after surgery on patient-reported quality of recovery after minimally invasive colorectal cancer surgery.",
+      "reported_at": "2026-12-03T20:45:54.315723"
     }
   }
 }
