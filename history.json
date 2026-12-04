@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "42012770": {
-      "title": "Outcomes of Early Compared to Late Interval Cholecystectomy Post-Percutaneous Cholecystostomy in Patients Diagnosed With Acute Cholecystitis: A Systematic Review and Meta-Analysis.",
-      "reported_at": "2026-06-06T21:53:02.713487"
-    },
     "42229665": {
       "title": "Long-Term Outcomes of Hybrid Endoscopic Submucosal Dissection in a Tertiary Care Center.",
       "reported_at": "2026-06-07T21:57:46.270559"
@@ -1035,6 +1031,10 @@
     "43113819": {
       "title": "Impact of enhanced recovery after surgery on patient-reported quality of recovery after minimally invasive colorectal cancer surgery.",
       "reported_at": "2026-12-03T20:45:54.315723"
+    },
+    "42849779": {
+      "title": "Pouchitis incidence after ileal pouch-anal anastomosis: multicenter comparison of open and minimally invasive surgical approaches.",
+      "reported_at": "2026-12-04T10:28:13.724456"
     }
   }
 }
