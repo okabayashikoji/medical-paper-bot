@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42229665": {
-      "title": "Long-Term Outcomes of Hybrid Endoscopic Submucosal Dissection in a Tertiary Care Center.",
-      "reported_at": "2026-06-07T21:57:46.270559"
-    },
-    "41183600": {
-      "title": "Economic impact and utilization trends of peroral endoscopic myotomy and endoscopic submucosal dissection.",
-      "reported_at": "2026-06-07T21:57:46.270559"
-    },
-    "41015273": {
-      "title": "Endoscopic submucosal dissection combined with endoscopic closure of gastrointestinal fistulas, including those refractory to previous treatment: results after descriptive series (with video).",
-      "reported_at": "2026-06-07T21:57:46.270559"
-    },
-    "41456749": {
-      "title": "Repositionable Elastic Adaptive Customizable Traction multipoint elastic traction for colorectal endoscopic submucosal dissection: a retrospective single-center feasibility series of 59 consecutive cases (with video).",
-      "reported_at": "2026-06-07T21:57:46.270559"
-    },
-    "41275893": {
-      "title": "Durability of cryoballoon ablation for eradication of neoplastic Barrett's esophagus: a multicenter prospective cohort study (with video).",
-      "reported_at": "2026-06-07T21:57:46.270559"
-    },
     "42249120": {
       "title": "A prospective randomized comparative trial of da Vinci SP versus da Vinci Xi in colon and rectosigmoid cancer surgery: a single-center, open-label study protocol.",
       "reported_at": "2026-06-08T22:18:37.785520"
@@ -1035,6 +1015,10 @@
     "42849779": {
       "title": "Pouchitis incidence after ileal pouch-anal anastomosis: multicenter comparison of open and minimally invasive surgical approaches.",
       "reported_at": "2026-12-04T10:28:13.724456"
+    },
+    "42800757": {
+      "title": "Ventriculoperitoneal shunt management strategies during emergency abdominal surgery: A retrospective cohort analysis.",
+      "reported_at": "2026-12-05T02:42:33.169801"
     }
   }
 }
