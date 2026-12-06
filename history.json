@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42249120": {
-      "title": "A prospective randomized comparative trial of da Vinci SP versus da Vinci Xi in colon and rectosigmoid cancer surgery: a single-center, open-label study protocol.",
-      "reported_at": "2026-06-08T22:18:37.785520"
-    },
-    "42048918": {
-      "title": "Prognostic significance of post-neoadjuvant MRI-detected extramural venous invasion and tumour deposits in rectal cancer: a systematic review and meta-analysis.",
-      "reported_at": "2026-06-08T22:18:37.785520"
-    },
-    "41895641": {
-      "title": "Impact of Enhanced Recovery After Surgery on factors affecting postoperative recovery in colorectal cancer: a multicenter propensity score-matched analysis.",
-      "reported_at": "2026-06-08T22:18:37.785520"
-    },
-    "40560501": {
-      "title": "Consensus Guideline for the Management of Patients with Appendiceal Tumors, Part 2: Appendiceal Tumors with Peritoneal Involvement.",
-      "reported_at": "2026-06-08T22:18:37.785520"
-    },
-    "42247965": {
-      "title": "Young onset rectal cancer (YORC): a descriptive tertiary center analysis.",
-      "reported_at": "2026-06-08T22:18:37.785520"
-    },
     "42271017": {
       "title": "Surgeon workload in supervised robotic colorectal surgery: a surgical task load index study.",
       "reported_at": "2026-06-11T22:46:59.029823"
@@ -1019,6 +999,18 @@
     "42800757": {
       "title": "Ventriculoperitoneal shunt management strategies during emergency abdominal surgery: A retrospective cohort analysis.",
       "reported_at": "2026-12-05T02:42:33.169801"
+    },
+    "42250771": {
+      "title": "Pocket-creation versus conventional method in endoscopic submucosal dissection of gastric body tumors: a randomized controlled noninferiority, multicenter trial.",
+      "reported_at": "2026-12-06T01:57:12.554452"
+    },
+    "43137795": {
+      "title": "Clinical outcomes of underwater endoscopic submucosal dissection with adjunctive gel immersion endoscopy: a propensity score-matched analysis.",
+      "reported_at": "2026-12-06T01:57:12.554452"
+    },
+    "43120200": {
+      "title": "Simultaneous endoscopic submucosal dissection for synchronous early hypopharyngeal and esophageal squamous cell neoplasms: technical feasibility, procedural strategy, and perioperative outcomes.",
+      "reported_at": "2026-12-06T01:57:12.554452"
     }
   }
 }
