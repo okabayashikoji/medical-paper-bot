@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42271017": {
-      "title": "Surgeon workload in supervised robotic colorectal surgery: a surgical task load index study.",
-      "reported_at": "2026-06-11T22:46:59.029823"
-    },
-    "42260245": {
-      "title": "A novel real-time assessment of intestinal perfusion with dual imaging using ICG fluorescence and capillaroscopy in colorectal surgery.",
-      "reported_at": "2026-06-11T22:46:59.029823"
-    },
-    "42260176": {
-      "title": "Feasibility of laser speckle contrast imaging (LSCI) in colorectal surgery: a prospective comparison with indocyanine green (ICG) fluorescence angiography.",
-      "reported_at": "2026-06-11T22:46:59.029823"
-    },
-    "42249134": {
-      "title": "Single-port versus multiport robotic colectomy for colonic neoplasia: short-term outcomes and learning-curve analysis.",
-      "reported_at": "2026-06-11T22:46:59.029823"
-    },
-    "42248297": {
-      "title": "Proximal Adenomas with High-Grade Dysplasia are Associated with Increased Cumulative Incidence of Post-polypectomy Colon Cancer: A SEER-Medicare Analysis.",
-      "reported_at": "2026-06-11T22:46:59.029823"
-    },
     "42286181": {
       "title": "Endoscopy training under the SIMPL lens: insights on resident competency and autonomy.",
       "reported_at": "2026-06-14T22:01:40.220217"
@@ -1031,6 +1011,18 @@
     "42849331": {
       "title": "Epidemiology of resected colorectal liver metastasis and use of perioperative chemotherapy: a prospective cohort study on the impact of next generation sequencing and mutation profiling in a real-world population.",
       "reported_at": "2026-12-07T02:08:22.377034"
+    },
+    "43147415": {
+      "title": "Optimizing Outcomes of the Liver-First Approach in Synchronous Colorectal Liver Metastases: The Critical Role of Resection Interval. Insights from 739 Patients of the LiverMetSurvey Registry.",
+      "reported_at": "2026-12-10T09:04:40.867219"
+    },
+    "43153549": {
+      "title": "Utility of Personal Statements in the Colorectal Surgery Fellowship Application.",
+      "reported_at": "2026-12-10T09:04:40.867219"
+    },
+    "43137747": {
+      "title": "Large language models in colorectal surgical decision-making: a blinded expert evaluation of performance and safety.",
+      "reported_at": "2026-12-10T09:04:40.867219"
     }
   }
 }
