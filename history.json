@@ -1,29 +1,5 @@
 {
   "reported_pmids": {
-    "42286181": {
-      "title": "Endoscopy training under the SIMPL lens: insights on resident competency and autonomy.",
-      "reported_at": "2026-06-14T22:01:40.220217"
-    },
-    "42283878": {
-      "title": "Postoperative anastomotic leakage after colon cancer surgery may reduce long-term survival.",
-      "reported_at": "2026-06-15T22:54:48.161123"
-    },
-    "42289636": {
-      "title": "Predominance of Peritoneal Metastasis in the Recurrence Pattern of T4 Colorectal Cancer: A Retrospective Cohort Study.",
-      "reported_at": "2026-06-15T22:54:48.161123"
-    },
-    "42272043": {
-      "title": "Comparative Oncologic Outcomes of Laparoscopic versus Open Surgery for Early-Onset Low Rectal Cancer: 3-Year Results From the LASRE Trial.",
-      "reported_at": "2026-06-15T22:54:48.161123"
-    },
-    "42263810": {
-      "title": "Comparative Effectiveness of Preoperative Prehabilitation Modalities for Postoperative Recovery in Colorectal Cancer: A Systematic Review and Network Meta-analysis.",
-      "reported_at": "2026-06-15T22:54:48.161123"
-    },
-    "42288005": {
-      "title": "Immunotherapy and surgical decision-making in Lynch syndrome-associated colorectal cancer: Implications for personalized management and guideline revision.",
-      "reported_at": "2026-06-15T22:54:48.161123"
-    },
     "41733254": {
       "title": "Antithrombotic Therapy Is a Risk Factor for Anastomotic Leakage in Prospective Cohort of Colorectal Surgery Patients.",
       "reported_at": "2026-06-18T22:49:35.161063"
@@ -1027,6 +1003,10 @@
     "43137792": {
       "title": "How long should you wait? Impact of the stage 1-2 interval on outcomes following three-stage restorative proctocolectomy.",
       "reported_at": "2026-12-11T10:40:17.061203"
+    },
+    "43149806": {
+      "title": "Accuracy versus applicability: a systematic review and meta-analysis of pre-procedural prediction models for non-curative resection after gastric endoscopic submucosal dissection.",
+      "reported_at": "2026-12-13T08:55:33.765631"
     }
   }
 }
