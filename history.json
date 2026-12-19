@@ -1,41 +1,5 @@
 {
   "reported_pmids": {
-    "42307509": {
-      "title": "The American Society for Gastrointestinal Endoscopy Technology Status Evaluation Report: endoscopic submucosal dissection.",
-      "reported_at": "2026-06-21T22:07:35.934817"
-    },
-    "42315779": {
-      "title": "Recurrence rates following endoscopic mucosal resection versus endoscopic submucosal dissection for colorectal polyps: a systematic review and meta-analysis of randomized controlled trials.",
-      "reported_at": "2026-06-21T22:07:35.934817"
-    },
-    "42319428": {
-      "title": "Development of a robotic training curriculum for visceral and gastrointestinal surgical trainees: an international Delphi study.",
-      "reported_at": "2026-06-21T22:07:35.934817"
-    },
-    "42298036": {
-      "title": "Machine learning-driven automated evaluation of surgical skills during laparoscopic distal gastrectomy based on blood pixel analysis.",
-      "reported_at": "2026-06-21T22:07:35.934817"
-    },
-    "42301506": {
-      "title": "Sinusoidal injury and portal hypertension after hepatectomy for colorectal liver metastases: predictors, risk stratification, and clinical outcomes.",
-      "reported_at": "2026-06-22T22:31:12.489503"
-    },
-    "42298064": {
-      "title": "Evaluation of the prognostic impact of intraoperative cytology results according to tumor sidedness in stage II/III resectable colorectal cancer.",
-      "reported_at": "2026-06-22T22:31:12.489503"
-    },
-    "42322125": {
-      "title": "Expression of the High Affinity Neurotensin Receptor Defines an Immune‑cold, Poor‑prognosis Colorectal Cancer Subtype.",
-      "reported_at": "2026-06-22T22:31:12.489503"
-    },
-    "42314799": {
-      "title": "Association of preoperative systemic inflammation with postoperative complications after colon carcinoma resection.",
-      "reported_at": "2026-06-22T22:31:12.489503"
-    },
-    "42319589": {
-      "title": "Distal Resection Margin Collagen Score to Predict Major Low Anterior Resection Syndrome After Neoadjuvant Chemoradiotherapy in Rectal Cancer.",
-      "reported_at": "2026-06-22T22:31:12.489503"
-    },
     "42340495": {
       "title": "Enhanced recovery protocols: compliance and outcome in elective vs. emergency colorectal surgery.",
       "reported_at": "2026-06-25T22:15:05.898862"
@@ -1027,6 +991,10 @@
     "43199615": {
       "title": "Triclosan-coated versus uncoated sutures for preventing surgical site infection in colorectal surgery: a systematic review and meta-analysis.",
       "reported_at": "2026-12-17T23:58:17.132581"
+    },
+    "43190389": {
+      "title": "Explosive Weapons Trauma Care Collective Blast Injury Clinical Practice Guideline: Extremity Crush and Compartment Syndrome.",
+      "reported_at": "2026-12-19T23:37:05.869231"
     }
   }
 }
